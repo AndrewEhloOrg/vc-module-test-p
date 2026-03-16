@@ -1,0 +1,84 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11605.240 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{C555DBEB-AA26-4ABD-BC3F-23A5002079C9}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Artem.TestP.Web", "src\Artem.TestP.Web\Artem.TestP.Web.csproj", "{1ECD0ECE-B1AC-4DAA-A29A-D49C14DBE89B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Artem.TestP.Data", "src\Artem.TestP.Data\Artem.TestP.Data.csproj", "{1835BDCD-C7CA-4C66-9FD1-FE07BC61642E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Artem.TestP.Core", "src\Artem.TestP.Core\Artem.TestP.Core.csproj", "{6E1388FD-C120-474C-8251-C5352E035B32}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Artem.TestP.Data.MySql", "src\Artem.TestP.Data.MySql\Artem.TestP.Data.MySql.csproj", "{DBA8FA67-8A65-4589-9525-1C0041019FFC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Artem.TestP.Data.PostgreSql", "src\Artem.TestP.Data.PostgreSql\Artem.TestP.Data.PostgreSql.csproj", "{40524502-252B-4DC1-B889-796187D07D6E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Artem.TestP.Data.SqlServer", "src\Artem.TestP.Data.SqlServer\Artem.TestP.Data.SqlServer.csproj", "{AFECA744-6F58-458C-BFE0-71600246845C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0DE3699D-8D2C-4C20-A9D3-C2571BD20E66}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Artem.TestP.Tests", "tests\Artem.TestP.Tests\Artem.TestP.Tests.csproj", "{6DF319AA-E961-4CDE-8D85-1ACD2B462E1C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{A1F2C21D-C4EF-482C-B7EF-69C3C78727E6}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		.gitignore = .gitignore
+		Directory.Build.props = Directory.Build.props
+		LICENSE = LICENSE
+		module.ignore = module.ignore
+		README.md = README.md
+		Artem.TestP.sln.DotSettings = Artem.TestP.sln.DotSettings
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1ECD0ECE-B1AC-4DAA-A29A-D49C14DBE89B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1ECD0ECE-B1AC-4DAA-A29A-D49C14DBE89B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1ECD0ECE-B1AC-4DAA-A29A-D49C14DBE89B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1ECD0ECE-B1AC-4DAA-A29A-D49C14DBE89B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1835BDCD-C7CA-4C66-9FD1-FE07BC61642E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1835BDCD-C7CA-4C66-9FD1-FE07BC61642E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1835BDCD-C7CA-4C66-9FD1-FE07BC61642E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1835BDCD-C7CA-4C66-9FD1-FE07BC61642E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E1388FD-C120-474C-8251-C5352E035B32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E1388FD-C120-474C-8251-C5352E035B32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E1388FD-C120-474C-8251-C5352E035B32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E1388FD-C120-474C-8251-C5352E035B32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBA8FA67-8A65-4589-9525-1C0041019FFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBA8FA67-8A65-4589-9525-1C0041019FFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBA8FA67-8A65-4589-9525-1C0041019FFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBA8FA67-8A65-4589-9525-1C0041019FFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40524502-252B-4DC1-B889-796187D07D6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40524502-252B-4DC1-B889-796187D07D6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40524502-252B-4DC1-B889-796187D07D6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40524502-252B-4DC1-B889-796187D07D6E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AFECA744-6F58-458C-BFE0-71600246845C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AFECA744-6F58-458C-BFE0-71600246845C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AFECA744-6F58-458C-BFE0-71600246845C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AFECA744-6F58-458C-BFE0-71600246845C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6DF319AA-E961-4CDE-8D85-1ACD2B462E1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6DF319AA-E961-4CDE-8D85-1ACD2B462E1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6DF319AA-E961-4CDE-8D85-1ACD2B462E1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6DF319AA-E961-4CDE-8D85-1ACD2B462E1C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1ECD0ECE-B1AC-4DAA-A29A-D49C14DBE89B} = {C555DBEB-AA26-4ABD-BC3F-23A5002079C9}
+		{1835BDCD-C7CA-4C66-9FD1-FE07BC61642E} = {C555DBEB-AA26-4ABD-BC3F-23A5002079C9}
+		{6E1388FD-C120-474C-8251-C5352E035B32} = {C555DBEB-AA26-4ABD-BC3F-23A5002079C9}
+		{DBA8FA67-8A65-4589-9525-1C0041019FFC} = {C555DBEB-AA26-4ABD-BC3F-23A5002079C9}
+		{40524502-252B-4DC1-B889-796187D07D6E} = {C555DBEB-AA26-4ABD-BC3F-23A5002079C9}
+		{AFECA744-6F58-458C-BFE0-71600246845C} = {C555DBEB-AA26-4ABD-BC3F-23A5002079C9}
+		{6DF319AA-E961-4CDE-8D85-1ACD2B462E1C} = {0DE3699D-8D2C-4C20-A9D3-C2571BD20E66}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2F81512F-7F7F-4CCE-BCE4-CFBDDE9B1484}
+	EndGlobalSection
+EndGlobal

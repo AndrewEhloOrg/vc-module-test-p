@@ -1,0 +1,24 @@
+{
+  "TestP": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-p:access": "Open TestP menu",
+    "test-p:create": "Create TestP related data",
+    "test-p:read": "View TestP related data",
+    "test-p:update": "Update TestP related data",
+    "test-p:delete": "Delete TestP related data"
+  },
+  "settings": {
+    "TestP": {
+      "Enabled": {
+        "title": "TestP Enabled",
+        "description": "TestP Enabled setting"
+      }
+    }
+  }
+}
